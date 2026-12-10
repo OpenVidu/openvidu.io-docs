@@ -244,7 +244,7 @@ We recommend to configure an External Elasticsearch and Kibana. Take a look into
 
 ##### Videoconference application
 
-By default, the [OpenVidu Call](https://openvidu.io/openvidu-call){:target="_blank"} application is deployed alongside OpenVidu Platform. It is accessible in the URL:
+By default, the [OpenVidu Call](https://openvidu.io/latest/meet/){:target="_blank"} application is deployed alongside OpenVidu Platform. It is accessible in the URL:
 
 ```console
 https://DOMAIN_OR_PUBLIC_IP:HTTPS_PORT/
