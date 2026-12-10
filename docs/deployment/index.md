@@ -110,7 +110,7 @@ If you want to develop using OpenVidu PRO specific features, then you should use
 
 ## Deploy OpenVidu based applications
 
-When deploying OpenVidu platform for production the [OpenVidu Call](https://openvidu.io/openvidu-call/){:target="_blank"} application is automatically deployed.
+When deploying OpenVidu platform for production the [OpenVidu Call](https://openvidu.io/latest/meet/){:target="_blank"} application is automatically deployed.
 
 You can remove OpenVidu Call application from the OpenVidu platform. 
 
