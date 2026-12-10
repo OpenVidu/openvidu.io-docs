@@ -184,7 +184,7 @@ Some interesting use cases you can implement with OpenVidu:
 - A security platform where you can receive video from security cameras/webcams. You could even receive a notification when some movement is detected in a region of the video
 - An application to receive video from drones equipped with an IP camera
 
-The possibilities are endless. You can check our **[Demos](https://openvidu.io/demos){:target="_blank"}** to get an idea of what you can do with OpenVidu. Here some cool pictures of them:
+The possibilities are endless. You can check our **[Demos](https://meet-demo-app.openvidu.io){:target="_blank"}** to get an idea of what you can do with OpenVidu. Here some cool pictures of them:
 
 <div class="docs-gallery">
   <a data-fancybox="gallery-wellcome" href="img/demos/call-good2.png"><img class="img-responsive img-wellcome" src="img/demos/call-good2.png"/></a>
