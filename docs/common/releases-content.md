@@ -521,7 +521,7 @@ Do you want to stream your OpenVidu Sessions to thousands of users? You can now 
 
 Check out the official documentation [here](https://docs.openvidu.io/en/2.26.0/advanced-features/broadcast/).
 
-> The broadcasting feature is included in the **OpenVidu Components** library (so currently available in [openvidu-angular](https://docs.openvidu.io/en/2.26.0/api/openvidu-angular/)) and in the [**OpenVidu Call**](https://openvidu.io/openvidu-call) application
+> The broadcasting feature is included in the **OpenVidu Components** library (so currently available in [openvidu-angular](https://docs.openvidu.io/en/2.26.0/api/openvidu-angular/)) and in the [**OpenVidu Call**](https://openvidu.io/latest/meet/) application
 
 <br>
 
@@ -2867,7 +2867,7 @@ There are 2 major changes in the way OpenVidu Pro takes advantage of its Elastic
 
 ##### OpenVidu Call complete overhaul
 
-[OpenVidu Call](https://openvidu.io/openvidu-call){:target="_blank"} is our flagship demo application. It is an example of a common use case of videoconferencing application, built with love and available for everyone with its open source license.
+[OpenVidu Call](https://openvidu.io/latest/meet/){:target="_blank"} is our flagship demo application. It is an example of a common use case of videoconferencing application, built with love and available for everyone with its open source license.
 
 People liked it so much that we decided to integrate it by default in OpenVidu 2.13.0 official deployments. Now, when deploying OpenVidu in production, OpenVidu Call is automatically added to the stack and you can start using it right away. But OpenVidu Call had some limitations that must be addressed.
 This is the complete changelog of OpenVidu Call in 2.14.0 release:
