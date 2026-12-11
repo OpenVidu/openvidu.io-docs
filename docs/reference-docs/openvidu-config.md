@@ -82,7 +82,7 @@ These configuration parameters apply to OpenVidu Pro and OpenVidu Enterprise.
 
 | Parameter | Description | Default value |
 | --------- | ----------- | ------------- |
-| **`OPENVIDU_PRO_LICENSE`** | License key of your OpenVidu Pro account. This parameter is mandatory to launch OpenVidu Pro clusters.<br>**[Sign up now to get your 15 day free trial!](https://openvidu.io/account)** | |
+| **`OPENVIDU_PRO_LICENSE`** | License key of your OpenVidu Pro account. This parameter is mandatory to launch OpenVidu Pro clusters.<br>**[Sign up now to get your 15 day free trial!](https://openvidu.io/account/)** | |
 | **`OPENVIDU_EDITION`** | OpenVidu Edition to run. Possible values are:<ul><li>`pro`: Run an **[OpenVidu Pro](openvidu-pro/)** cluster.</li><li>`enterprise`: Run an **[OpenVidu Enterprise](openvidu-enterprise/)** cluster.</li></ul> | **pro** |
 | **`OPENVIDU_PRO_CLUSTER_ID`** | Unique identifier of your cluster. Each OpenVidu Server Pro instance corresponds to one cluster. You can launch as many clusters as you want with your license key. The cluster ID will always be stored to disk so restarting OpenVidu Server Pro will keep the same previous cluster ID if this configuration parameter is not given a distinct value. | *A random string* |
 | **`OPENVIDU_PRO_CLUSTER_MEDIA_NODES`** | The desired number of Media Nodes on startup. If there are too many existing Media Nodes on startup, they will be automatically dropped until this number is reached. If there are not enough, more will be automatically launched. This property has effect only on **[AWS deployments](deployment/pro/aws/)** and if `OPENVIDU_PRO_CLUSTER_AUTOSCALING=false`. | **1** |
