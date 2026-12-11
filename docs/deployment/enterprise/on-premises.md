@@ -329,7 +329,7 @@ cd openvidu
 **6)** In this directory, you will find the `.env` file. This file contains all the configuration parameters that you need to set for the **OpenVidu Enterprise Node**. The minimal configuration that you need to set is the following:
 
 - **`DOMAIN_OR_PUBLIC_IP`**: Set the domain or public IP of the machine where you are installing the **OpenVidu Enterprise Node**. This domain name should be the same as the one used by the Load Balancer.
-- **`OPENVIDU_PRO_LICENSE`**: Set the license of your **OpenVidu License** subscription. You need an [OpenVidu account](https://openvidu.io/account) to purchase it. There's a 15 day free trial waiting for you!
+- **`OPENVIDU_PRO_LICENSE`**: Set the license of your **OpenVidu License** subscription. You need an [OpenVidu account](https://openvidu.io/account/) to purchase it. There's a 15 day free trial waiting for you!
 - **`OPENVIDU_SECRET`**: The OpenVidu Secret used by Applications to connect to the **OpenVidu Enterprise Node**.
 - **`OPENVIDU_ENTERPRISE_MEDIA_SERVER`**: The media server used by **OpenVidu Enterprise Node**. You can choose between `kurento` or `mediasoup`.
 - **`HTTPS_PORT`**: The port used by the Load Balancer to redirect the traffic to the **OpenVidu Enterprise Node**. This port should be the same as the one used in the Load Balancer.
