@@ -147,7 +147,7 @@ First, indicate a name for your deployment. Next fill each section with the **Pa
       <td><em>Your choice</em></br><span class="field-comment">For example: <em><strong>openvidu-multimaster</strong></em></span></td>
     </tr>
     <tr>
-      <td class="first-col">OpenVidu Pro License<br><span class="field-comment">Your purchased license key from your <a href="https://openvidu.io/account" target="_blank">OpenVidu account</a>. While in beta, you will not be charged.<span></td>
+      <td class="first-col">OpenVidu Pro License<br><span class="field-comment">Your purchased license key from your <a href="https://openvidu.io/account/" target="_blank">OpenVidu account</a>. While in beta, you will not be charged.<span></td>
       <td><em>Your OpenVidu Pro License key</em></td>
     </tr>
     <tr>
