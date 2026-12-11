@@ -71,7 +71,7 @@
     padding-left: 20px;
     padding-right: 20px;
     ">
-    Before deploying OpenVidu Pro you need to <strong><a href="https://openvidu.io/account" target="_blank">create an OpenVidu account</a></strong> to get your license key.<br>There's a <strong>15 day free trial</strong> waiting for you!
+    Before deploying OpenVidu Pro you need to <strong><a href="https://openvidu.io/account/" target="_blank">create an OpenVidu account</a></strong> to get your license key.<br>There's a <strong>15 day free trial</strong> waiting for you!
 </div>
 </div>
 
@@ -175,7 +175,7 @@ Configuration for your CloudFormation stack certificate. We provide 3 different 
 <div style="text-align: center" class="table-responsive">
   <table class="deploy-fields-table color-table-gray" style="margin-top: 10px; margin-bottom: 0px">
     <tr>
-      <td class="first-col">OpenVidu Pro License key<br><span class="field-comment">Your purchased license key from your <a href="https://openvidu.io/account" target="_blank">OpenVidu account</a>.  There's a 15 day free trial waiting for you!<span></td>
+      <td class="first-col">OpenVidu Pro License key<br><span class="field-comment">Your purchased license key from your <a href="https://openvidu.io/account/" target="_blank">OpenVidu account</a>.  There's a 15 day free trial waiting for you!<span></td>
       <td><em>Your OpenVidu Pro License key</em></td>
     </tr>
     <tr>
