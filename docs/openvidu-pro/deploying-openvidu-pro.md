@@ -72,7 +72,7 @@ This is the kind of certificate you will be using in your deployment. Three diff
 
 These fields respectively configure different [system properties](https://openvidu.io/docs/reference-docs/openvidu-server-params/){:target="_blank"} of OpenVidu Server.
 
-Besides, you'll find two fields for OpenVidu Pro credentials (_OpenViduProUsername_ and _OpenViduProPassword_). We provide those credentials for you and with them you'll be able to access the OpenVidu Pro artifact (contact us through <a href="https://openvidu.io/commercial" target="_blank"><strong>Commercial page</strong></a> to get them).
+Besides, you'll find two fields for OpenVidu Pro credentials (_OpenViduProUsername_ and _OpenViduProPassword_). We provide those credentials for you and with them you'll be able to access the OpenVidu Pro artifact (contact us through <a href="https://openvidu.io/support/" target="_blank"><strong>Commercial page</strong></a> to get them).
 
 <div class="row">
     <div style="margin: 5px 15px 35px 15px">
@@ -214,7 +214,7 @@ To consume [OpenVidu REST API](reference-docs/REST-API/){:target="_blank"}, use 
     padding-left: 20px;
     padding-right: 20px;
     ">
-    Before deploying OpenVidu Pro you need to contact us through <a href="https://openvidu.io/commercial" target="_blank"><strong>Commercial page</strong></a> to get the credentials you will need during the deployment process
+    Before deploying OpenVidu Pro you need to contact us through <a href="https://openvidu.io/support/" target="_blank"><strong>Commercial page</strong></a> to get the credentials you will need during the deployment process
 </div>
 </div>
 
@@ -338,7 +338,7 @@ You need to change:
 
 ### 4) Ansible's variables
 
-In `./group_vars/all` file you will find all the parameters used to configure the infrastructure. Two of them will be the credentials needed to deploy OpenVidu Pro (contact us through <a href="https://openvidu.io/commercial" target="_blank"><strong>Commercial page</strong></a> to get them)
+In `./group_vars/all` file you will find all the parameters used to configure the infrastructure. Two of them will be the credentials needed to deploy OpenVidu Pro (contact us through <a href="https://openvidu.io/support/" target="_blank"><strong>Commercial page</strong></a> to get them)
 
 <br>
 
